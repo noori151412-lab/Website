@@ -10,21 +10,22 @@
 
 <body>
 
-    <!-- Navbar -->
+   <!-- Navbar -->
     <header class="navbar">
         <div class="nav-container">
 
             <div class="logo">
-                <img src="../assets/009.be466fed5a7f99c75ae0.png" alt="Techslab Logo">
+                <img src="./assets/009.be466fed5a7f99c75ae0.png" alt="Techslab Logo">
             </div>
 
             <nav>
                 <ul class="nav-links">
-                    <li><a href="#" class="active">HOME</a></li>
-                    <li><a href="#">ABOUT</a></li>
-                    <li><a href="#">PORTFOLIO</a></li>
-                    <li><a href="#">SERVICES</a></li>
-                    <li><a href="#">CONTACT US</a></li>
+                    <!-- Yahan href ko IDs ke sath update kiya hai -->
+                    <li><a href="#home" class="active">HOME</a></li>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#portfolio">PORTFOLIO</a></li>
+                    <li><a href="#services">SERVICES</a></li>
+                    <li><a href="#contact">CONTACT US</a></li>
                 </ul>
             </nav>
 
@@ -57,13 +58,13 @@
         <h2>PORTFOLIO</h2>
 
         <div class="portfolio-grid">
-            <div class="item"><img src="../assets/image 1.png" alt=""></div>
-            <div class="item"><img src="../assets/image2.png" alt=""></div>
-            <div class="item"><img src="../assets/image3.png" alt=""></div>
-            <div class="item"><img src="../assets/image4.png" alt=""></div>
-            <div class="item"><img src="../assets/image5.png" alt=""></div>
-            <div class="item"><img src="../assets/image6.png" alt=""></div>
-            <div class="item"><img src="../assets/image7.png" alt=""></div>
+            <div class="item"><img src="./assets/image 1.png" alt=""></div>
+            <div class="item"><img src="./assets/image2.png" alt=""></div>
+            <div class="item"><img src="./assets/image3.png" alt=""></div>
+            <div class="item"><img src="./assets/image4.png" alt=""></div>
+            <div class="item"><img src="./assets/image5.png" alt=""></div>
+            <div class="item"><img src="./assets/image6.png" alt=""></div>
+            <div class="item"><img src="./assets/image7.png" alt=""></div>
         </div>
     </section>
     <section class="services" id="services">
@@ -74,7 +75,7 @@
 
             <!-- Left Image -->
             <div class="services-img">
-                <img src="../assets/hello.ca5e6cae604b7e49440b.gif" alt="Services">
+                <img src="./assets/hello.ca5e6cae604b7e49440b.gif" alt="Services">
             </div>
 
             <!-- Right Content -->
@@ -127,7 +128,7 @@
         <div class="team-container">
 
             <div class="team-box">
-                <img src="../assets/ceo.9248f61e4ef4395a1192.jpg" alt="CEO">
+                <img src="./assets/ceo.9248f61e4ef4395a1192.jpg" alt="CEO">
                 <div>
                     <h3>SHOAIB RAZA <span>(CEO)</span></h3>
                     <p>
@@ -138,7 +139,7 @@
             </div>
 
             <div class="team-box">
-                <img src="../assets/ridam.4bf64a56bf11eb0f67b4.jpg" alt="Sales Executive">
+                <img src="./assets/ridam.4bf64a56bf11eb0f67b4.jpg" alt="Sales Executive">
                 <div>
                     <h3>RIDA MAKNOON <span>(Sales Executive)</span></h3>
                     <p>
@@ -149,7 +150,7 @@
             </div>
 
             <div class="team-box">
-                <img src="../assets/rafaqat.5914dc1dffb3e2000537.jpg" alt="Graphic Designer">
+                <img src="./assets/rafaqat.5914dc1dffb3e2000537.jpg" alt="Graphic Designer">
                 <div>
                     <h3>RAFAQAT ALI <span>(Graphic Designer)</span></h3>
                     <p>
@@ -160,7 +161,7 @@
             </div>
 
             <div class="team-box">
-                <img src="../assets/Haider.6d82857086a1073ff3d2.jpg" alt="SEO Specialist">
+                <img src="./assets/Haider.6d82857086a1073ff3d2.jpg" alt="SEO Specialist">
                 <div>
                     <h3>HAIDER ALI <span>(SEO Specialist)</span></h3>
                     <p>
@@ -176,9 +177,17 @@
     <section class="contact" id="contact">
 
     <h2>CONTACT US</h2>
+<!-- Contact Form -->
+<section class="contact-form">
+    <form>
+        <input type="text" placeholder="Enter username">
+        <input type="email" placeholder="Enter email">
+        <textarea placeholder="Enter message"></textarea>
+        <button>Send Message</button>
+    </form>
+</section>
 
     <div class="contact-wrapper">
-
         <!-- Left Links -->
         <div class="contact-links">
             <h3>LINKS</h3>
@@ -204,17 +213,6 @@
     </div>
 
 </section>
-
-<!-- Contact Form -->
-<section class="contact-form">
-    <form>
-        <input type="text" placeholder="Enter username">
-        <input type="email" placeholder="Enter email">
-        <textarea placeholder="Enter message"></textarea>
-        <button>Send Message</button>
-    </form>
-</section>
-
 <!-- Footer -->
 <footer>
     <p>Copyright © 2026</p>
